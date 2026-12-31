@@ -1,0 +1,63 @@
+[2026-12-31 17:21:07 IST] [INFO] [20261231115107-en] === run 20261231115107-en | lang=en | mode=preview (MOCK) | publishing OFF - mode is "preview" (needs "publish")
+[2026-12-31 17:21:07 IST] [INFO] [20261231115107-en] Story: "The Chai Seller Outsmarted a Millionaire" [business secrets] lang=en 10 scenes, 135 words, model=mock
+[2026-12-31 17:21:08 IST] [INFO] [20261231115107-en] Narration length: 52.0s (target 40-60s)
+[2026-12-31 17:21:10 IST] [WARN] [20261231115107-en] --no-render: skipping Remotion render (logic test only)
+[2026-12-31 17:21:10 IST] [INFO] [20261231115107-en] YouTube title: The Chai Seller Outsmarted a Millionaire #Shorts
+[2026-12-31 17:21:10 IST] [INFO] [20261231115107-en] PREVIEW ONLY - not uploading (mode is "preview" (needs "publish")). Download the MP4 from the workflow artifact or ./out.
+[2026-12-31 17:21:10 IST] [INFO] [20261231115110-hi] === run 20261231115110-hi | lang=hi | mode=preview (MOCK) | publishing OFF - mode is "preview" (needs "publish")
+[2026-12-31 17:21:10 IST] [INFO] [20261231115110-hi] Story: "Chai wale ne crorepati ko hara diya" [business secrets] lang=hi 10 scenes, 135 words, model=mock
+[2026-12-31 17:21:11 IST] [INFO] [20261231115110-hi] Narration length: 52.0s (target 40-60s)
+[2026-12-31 17:21:12 IST] [WARN] [20261231115110-hi] --no-render: skipping Remotion render (logic test only)
+[2026-12-31 17:21:12 IST] [INFO] [20261231115110-hi] YouTube title: चाय वाले ने करोड़पति को हरा दिया! #Shorts
+[2026-12-31 17:21:12 IST] [INFO] [20261231115110-hi] PREVIEW ONLY - not uploading (mode is "preview" (needs "publish")). Download the MP4 from the workflow artifact or ./out.
+[2026-12-31 17:21:12 IST] [INFO] [20261231115110-hi] === done
+[2026-12-31 17:21:55 IST] [INFO] [20261231115155-en] === run 20261231115155-en | lang=en | mode=preview (MOCK) | publishing OFF - mode is "preview" (needs "publish")
+[2026-12-31 17:21:55 IST] [INFO] [20261231115155-en] Story: "The Chai Seller Outsmarted a Millionaire" [business secrets] lang=en 10 scenes, 135 words, model=mock
+[2026-12-31 17:21:56 IST] [INFO] [20261231115155-en] Narration length: 52.0s (target 40-60s)
+[2026-12-31 17:21:58 IST] [WARN] [20261231115155-en] --no-render: skipping Remotion render (logic test only)
+[2026-12-31 17:21:58 IST] [INFO] [20261231115155-en] YouTube title: The Chai Seller Outsmarted a Millionaire #Shorts
+[2026-12-31 17:21:58 IST] [ERROR] [20261231115155-en] FAILED (en): TypeError: Cannot read properties of undefined (reading 'push')
+    at recordItem (file:///D:/CLIPSAI/scripts/lib/history.mjs:69:17)
+    at makeOne (file:///D:/CLIPSAI/scripts/run.mjs:160:16)
+    at main (file:///D:/CLIPSAI/scripts/run.mjs:209:23)
+    at file:///D:/CLIPSAI/scripts/run.mjs:221:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+[2026-12-31 17:21:58 IST] [INFO] [20261231115158-hi] === run 20261231115158-hi | lang=hi | mode=preview (MOCK) | publishing OFF - mode is "preview" (needs "publish")
+[2026-12-31 17:21:58 IST] [INFO] [20261231115158-hi] Story: "Chai wale ne crorepati ko hara diya" [business secrets] lang=hi 10 scenes, 135 words, model=mock
+[2026-12-31 17:21:59 IST] [INFO] [20261231115158-hi] Narration length: 52.0s (target 40-60s)
+[2026-12-31 17:22:00 IST] [WARN] [20261231115158-hi] --no-render: skipping Remotion render (logic test only)
+[2026-12-31 17:22:00 IST] [INFO] [20261231115158-hi] YouTube title: चाय वाले ने करोड़पति को हरा दिया! #Shorts
+[2026-12-31 17:22:00 IST] [ERROR] [20261231115158-hi] FAILED (hi): TypeError: Cannot read properties of undefined (reading 'push')
+    at recordItem (file:///D:/CLIPSAI/scripts/lib/history.mjs:69:17)
+    at makeOne (file:///D:/CLIPSAI/scripts/run.mjs:160:16)
+    at main (file:///D:/CLIPSAI/scripts/run.mjs:209:23)
+[2026-12-31 17:22:00 IST] [INFO] [20261231115158-hi] === done
+[2026-12-31 17:22:06 IST] [INFO] [20261231115206-en] === run 20261231115206-en | lang=en | mode=preview (MOCK) | publishing OFF - mode is "preview" (needs "publish")
+[2026-12-31 17:22:06 IST] [INFO] [20261231115206-en] Story: "The Chai Seller Outsmarted a Millionaire" [business secrets] lang=en 10 scenes, 135 words, model=mock
+[2026-12-31 17:22:07 IST] [INFO] [20261231115206-en] Narration length: 52.0s (target 40-60s)
+[2026-12-31 17:22:09 IST] [WARN] [20261231115206-en] --no-render: skipping Remotion render (logic test only)
+[2026-12-31 17:22:09 IST] [INFO] [20261231115206-en] YouTube title: The Chai Seller Outsmarted a Millionaire #Shorts
+[2026-12-31 17:22:09 IST] [ERROR] [20261231115206-en] FAILED (en): TypeError: Cannot read properties of undefined (reading 'push')
+    at recordItem (file:///D:/CLIPSAI/scripts/lib/history.mjs:69:17)
+    at makeOne (file:///D:/CLIPSAI/scripts/run.mjs:160:16)
+    at main (file:///D:/CLIPSAI/scripts/run.mjs:209:23)
+    at file:///D:/CLIPSAI/scripts/run.mjs:221:1
+    at ModuleJob.run (node:internal/modules/esm/module_job:561:25)
+    at async node:internal/modules/esm/loader:647:26
+    at async asyncRunEntryPointWithESMLoader (node:internal/modules/run_main:101:5)
+[2026-12-31 17:22:09 IST] [INFO] [20261231115206-en] === done
+[2026-12-31 17:22:28 IST] [INFO] [20261231115228-en] === run 20261231115228-en | lang=en | mode=preview (MOCK) | publishing OFF - mode is "preview" (needs "publish")
+[2026-12-31 17:22:28 IST] [INFO] [20261231115228-en] Story: "The Chai Seller Outsmarted a Millionaire" [business secrets] lang=en 10 scenes, 135 words, model=mock
+[2026-12-31 17:22:29 IST] [INFO] [20261231115228-en] Narration length: 52.0s (target 40-60s)
+[2026-12-31 17:22:30 IST] [WARN] [20261231115228-en] --no-render: skipping Remotion render (logic test only)
+[2026-12-31 17:22:30 IST] [INFO] [20261231115228-en] YouTube title: The Chai Seller Outsmarted a Millionaire #Shorts
+[2026-12-31 17:22:30 IST] [INFO] [20261231115228-en] PREVIEW ONLY - not uploading (mode is "preview" (needs "publish")). Download the MP4 from the workflow artifact or ./out.
+[2026-12-31 17:22:30 IST] [INFO] [20261231115230-hi] === run 20261231115230-hi | lang=hi | mode=preview (MOCK) | publishing OFF - mode is "preview" (needs "publish")
+[2026-12-31 17:22:30 IST] [INFO] [20261231115230-hi] Story: "Chai wale ne crorepati ko hara diya" [business secrets] lang=hi 10 scenes, 135 words, model=mock
+[2026-12-31 17:22:31 IST] [INFO] [20261231115230-hi] Narration length: 52.0s (target 40-60s)
+[2026-12-31 17:22:32 IST] [WARN] [20261231115230-hi] --no-render: skipping Remotion render (logic test only)
+[2026-12-31 17:22:32 IST] [INFO] [20261231115230-hi] YouTube title: चाय वाले ने करोड़पति को हरा दिया! #Shorts
+[2026-12-31 17:22:32 IST] [INFO] [20261231115230-hi] PREVIEW ONLY - not uploading (mode is "preview" (needs "publish")). Download the MP4 from the workflow artifact or ./out.
+[2026-12-31 17:22:32 IST] [INFO] [20261231115230-hi] === done

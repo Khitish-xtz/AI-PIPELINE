@@ -1,0 +1,127 @@
+name: Daily Cartoon Shorts (Hindi + English)
+
+on:
+  schedule:
+    # 03:30 UTC = 09:00 IST daily
+    - cron: "30 3 * * *"
+  workflow_dispatch:
+    inputs:
+      language:
+        description: "hi, en, or both"
+        required: false
+        default: "both"
+      dry_run:
+        description: "true = render video only (no YouTube upload)"
+        type: boolean
+        required: false
+        default: true
+      privacy_status:
+        description: "Privacy used when uploading (default: repo variable YOUTUBE_PRIVACY_STATUS or private)"
+        type: choice
+        options:
+          - private
+          - unlisted
+          - public
+        required: false
+        default: private
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-cartoon-shorts
+  cancel-in-progress: false
+
+jobs:
+  generate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - name: Checkout (includes committed topic history)
+        uses: actions/checkout@v4
+
+      - name: Setup Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+
+      - name: Setup Python (for free Edge TTS)
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Install system deps (ffmpeg + Devanagari fonts)
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y ffmpeg fonts-noto-core fonts-noto-color-emoji fonts-freefont-ttf
+
+      - name: Cache Remotion Chrome Headless Shell
+        uses: actions/cache@v4
+        with:
+          path: |
+            ~/.cache/remotion
+            node_modules/.remotion
+          key: remotion-chrome-${{ runner.os }}-${{ hashFiles('package-lock.json') }}
+
+      - name: Install Node dependencies
+        run: npm ci
+
+      - name: Install Edge TTS
+        run: pip install edge-tts
+
+      - name: Generate Hindi + English cartoon Shorts
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+          HAS_YT_SECRETS: ${{ secrets.YT_CLIENT_ID != '' && secrets.YT_CLIENT_SECRET != '' && secrets.YT_REFRESH_TOKEN != '' }}
+          IS_SCHEDULE: ${{ github.event_name == 'schedule' }}
+          INPUT_LANGUAGE: ${{ github.event.inputs.language }}
+          INPUT_DRY_RUN: ${{ github.event.inputs.dry_run }}
+          INPUT_PRIVACY: ${{ github.event.inputs.privacy_status }}
+          DEFAULT_PRIVACY: ${{ vars.YOUTUBE_PRIVACY_STATUS || 'private' }}
+        run: |
+          set -euo pipefail
+          VIDEO_LANG="${INPUT_LANGUAGE:-both}"
+          PRIVACY="${INPUT_PRIVACY:-${DEFAULT_PRIVACY}}"
+          if [ "$IS_SCHEDULE" = "true" ]; then
+            # Scheduled daily runs publish when YouTube secrets are configured; otherwise stay preview-safe.
+            if [ "$HAS_YT_SECRETS" = "true" ]; then
+              MODE=publish
+              PUBLISH_ENABLED=true
+            else
+              MODE=preview
+              PUBLISH_ENABLED=false
+            fi
+          elif [ "$INPUT_DRY_RUN" = "false" ]; then
+            MODE=publish
+            PUBLISH_ENABLED=true
+          else
+            MODE=preview
+            PUBLISH_ENABLED=false
+          fi
+          export YOUTUBE_PRIVACY_STATUS="$PRIVACY"
+          echo "language=$VIDEO_LANG mode=$MODE publish_enabled=$PUBLISH_ENABLED privacy=$PRIVACY"
+          node scripts/run.mjs --mode="$MODE" --language "$VIDEO_LANG"
+
+      - name: Upload video artifacts
+        uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: shorts-${{ github.run_number }}
+          path: |
+            out/**/*.mp4
+            out/**/*.json
+            work/**/story.json
+          retention-days: 14
+
+      - name: Commit history and upload log
+        if: always()
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add -f data/history.json data/upload-log.jsonl || true
+          git diff --cached --quiet || git commit -m "chore: update topic history [skip ci]"
+          git push || true

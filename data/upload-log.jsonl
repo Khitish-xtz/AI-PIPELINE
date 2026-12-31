@@ -1,0 +1,15 @@
+
+{"at":"2026-12-30T05:46:24.328Z","runId":"run","platform":"pipeline","status":"failed","error":"Unexpected token '﻿', \"﻿{\n  \"chan\"... is not valid JSON"}
+{"at":"2026-12-30T05:47:01.694Z","runId":"run","platform":"pipeline","status":"failed","error":"Invalid --language \"true\". Use hi, en, or both."}
+{"at":"2026-12-30T05:48:30.383Z","runId":"run","platform":"pipeline","status":"failed","error":"Invalid --language \"true\". Use hi, en, or both."}
+{"at":"2026-12-30T05:48:30.384Z","runId":"run","platform":"pipeline","status":"failed","error":"Invalid --language \"true\". Use hi, en, or both."}
+{"at":"2026-12-30T05:50:09.172Z","runId":"20261230055007-en","platform":"all","status":"skipped-preview","reason":"mode is \"preview\" (needs \"publish\")","title":"The Chai Seller Outsmarted a Millionaire","language":"en"}
+{"at":"2026-12-30T05:53:22.713Z","runId":"20261230055320-hi","platform":"all","status":"skipped-preview","reason":"mode is \"preview\" (needs \"publish\")","title":"Chai wale ne crorepati ko hara diya","language":"hi"}
+{"at":"2026-12-30T06:18:21.574Z","runId":"20261230060059-en","platform":"all","status":"skipped-preview","reason":"mode is \"preview\" (needs \"publish\")","title":"The Chai Seller Outsmarted a Millionaire","language":"en"}
+{"at":"2026-12-31T11:51:10.417Z","runId":"20261231115107-en","platform":"all","status":"skipped-preview","reason":"mode is \"preview\" (needs \"publish\")","title":"The Chai Seller Outsmarted a Millionaire","language":"en"}
+{"at":"2026-12-31T11:51:12.435Z","runId":"20261231115110-hi","platform":"all","status":"skipped-preview","reason":"mode is \"preview\" (needs \"publish\")","title":"Chai wale ne crorepati ko hara diya","language":"hi"}
+{"at":"2026-12-31T11:51:58.540Z","runId":"run","platform":"pipeline","status":"failed","error":"Cannot read properties of undefined (reading 'push')","language":"en"}
+{"at":"2026-12-31T11:52:00.785Z","runId":"run","platform":"pipeline","status":"failed","error":"Cannot read properties of undefined (reading 'push')","language":"hi"}
+{"at":"2026-12-31T11:52:09.202Z","runId":"run","platform":"pipeline","status":"failed","error":"Cannot read properties of undefined (reading 'push')","language":"en"}
+{"at":"2026-12-31T11:52:30.622Z","runId":"20261231115228-en","platform":"all","status":"skipped-preview","reason":"mode is \"preview\" (needs \"publish\")","title":"The Chai Seller Outsmarted a Millionaire","language":"en"}
+{"at":"2026-12-31T11:52:32.915Z","runId":"20261231115230-hi","platform":"all","status":"skipped-preview","reason":"mode is \"preview\" (needs \"publish\")","title":"Chai wale ne crorepati ko hara diya","language":"hi"}

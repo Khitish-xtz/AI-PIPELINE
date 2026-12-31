@@ -1,0 +1,34 @@
+[2026-12-30 11:20:07 IST] [INFO] [20261230055007-en] === run 20261230055007-en | lang=en | mode=preview (MOCK) | publishing OFF - mode is "preview" (needs "publish")
+[2026-12-30 11:20:07 IST] [INFO] [20261230055007-en] Story: "The Chai Seller Outsmarted a Millionaire" [business secrets] lang=en 10 scenes, 135 words, model=mock
+[2026-12-30 11:20:07 IST] [INFO] [20261230055007-en] Narration length: 52.0s (target 40-60s)
+[2026-12-30 11:20:09 IST] [WARN] [20261230055007-en] --no-render: skipping Remotion render (logic test only)
+[2026-12-30 11:20:09 IST] [INFO] [20261230055007-en] YouTube title: The Chai Seller Outsmarted a Millionaire #Shorts
+[2026-12-30 11:20:09 IST] [INFO] [20261230055007-en] PREVIEW ONLY - not uploading (mode is "preview" (needs "publish")). Download the MP4 from the workflow artifact or ./out.
+[2026-12-30 11:20:09 IST] [INFO] [20261230055007-en] === done
+[2026-12-30 11:23:20 IST] [INFO] [20261230055320-hi] === run 20261230055320-hi | lang=hi | mode=preview (MOCK) | publishing OFF - mode is "preview" (needs "publish")
+[2026-12-30 11:23:20 IST] [INFO] [20261230055320-hi] Story: "Chai wale ne crorepati ko hara diya" [business secrets] lang=hi 10 scenes, 135 words, model=mock
+[2026-12-30 11:23:21 IST] [INFO] [20261230055320-hi] Narration length: 52.0s (target 40-60s)
+[2026-12-30 11:23:22 IST] [WARN] [20261230055320-hi] --no-render: skipping Remotion render (logic test only)
+[2026-12-30 11:23:22 IST] [INFO] [20261230055320-hi] YouTube title: चाय वाले ने करोड़पति को हरा दिया! #Shorts
+[2026-12-30 11:23:22 IST] [INFO] [20261230055320-hi] PREVIEW ONLY - not uploading (mode is "preview" (needs "publish")). Download the MP4 from the workflow artifact or ./out.
+[2026-12-30 11:23:22 IST] [INFO] [20261230055320-hi] === done
+[2026-12-30 11:30:59 IST] [INFO] [20261230060059-en] === run 20261230060059-en | lang=en | mode=preview (MOCK) | publishing OFF - mode is "preview" (needs "publish")
+[2026-12-30 11:30:59 IST] [INFO] [20261230060059-en] Story: "The Chai Seller Outsmarted a Millionaire" [business secrets] lang=en 10 scenes, 135 words, model=mock
+[2026-12-30 11:31:00 IST] [INFO] [20261230060059-en] Narration length: 52.0s (target 40-60s)
+[2026-12-30 11:31:03 IST] [INFO] [20261230060059-en] Bundling Remotion project…
+[2026-12-30 11:31:32 IST] [INFO] [20261230060059-en] Rendering 1080x1920 @ 30fps, 1587 frames (52.9s)
+[2026-12-30 11:31:32 IST] [INFO] [20261230060059-en] render 0%
+[2026-12-30 11:31:55 IST] [INFO] [20261230060059-en] render 10%
+[2026-12-30 11:32:17 IST] [INFO] [20261230060059-en] render 20%
+[2026-12-30 11:32:44 IST] [INFO] [20261230060059-en] render 30%
+[2026-12-30 11:44:33 IST] [INFO] [20261230060059-en] render 40%
+[2026-12-30 11:45:10 IST] [INFO] [20261230060059-en] render 50%
+[2026-12-30 11:45:55 IST] [INFO] [20261230060059-en] render 60%
+[2026-12-30 11:46:33 IST] [INFO] [20261230060059-en] render 70%
+[2026-12-30 11:47:11 IST] [INFO] [20261230060059-en] render 80%
+[2026-12-30 11:47:49 IST] [INFO] [20261230060059-en] render 90%
+[2026-12-30 11:48:19 IST] [INFO] [20261230060059-en] render 100%
+[2026-12-30 11:48:20 IST] [INFO] [20261230060059-en] Render finished: D:\CLIPSAI\out\20261230060059-en-the-chai-seller-outsmarted-a-millionaire.mp4 (30.2 MB)
+[2026-12-30 11:48:21 IST] [INFO] [20261230060059-en] YouTube title: The Chai Seller Outsmarted a Millionaire #Shorts
+[2026-12-30 11:48:21 IST] [INFO] [20261230060059-en] PREVIEW ONLY - not uploading (mode is "preview" (needs "publish")). Download the MP4 from the workflow artifact or ./out.
+[2026-12-30 11:48:21 IST] [INFO] [20261230060059-en] === done
