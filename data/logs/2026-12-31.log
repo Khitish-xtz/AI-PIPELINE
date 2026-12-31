@@ -61,3 +61,123 @@
 [2026-12-31 17:22:32 IST] [INFO] [20261231115230-hi] YouTube title: चाय वाले ने करोड़पति को हरा दिया! #Shorts
 [2026-12-31 17:22:32 IST] [INFO] [20261231115230-hi] PREVIEW ONLY - not uploading (mode is "preview" (needs "publish")). Download the MP4 from the workflow artifact or ./out.
 [2026-12-31 17:22:32 IST] [INFO] [20261231115230-hi] === done
+[2026-12-31 17:28:22 IST] [INFO] [20261231115822-en] === run 20261231115822-en | lang=en | mode=preview (MOCK) | publishing OFF - mode is "preview" (needs "publish")
+[2026-12-31 17:28:22 IST] [INFO] [20261231115822-en] Story: "The Chai Seller Outsmarted a Millionaire" [business secrets] lang=en 10 scenes, 135 words, model=mock
+[2026-12-31 17:28:23 IST] [INFO] [20261231115822-en] Narration length: 52.0s (target 40-60s)
+[2026-12-31 17:28:28 IST] [INFO] [20261231115822-en] Bundling Remotion project…
+[2026-12-31 17:28:34 IST] [INFO] [20261231115822-en] Rendering 1080x1920 @ 30fps, 1587 frames (52.9s)
+[2026-12-31 17:28:35 IST] [INFO] [20261231115822-en] render 0%
+[2026-12-31 17:29:02 IST] [INFO] [20261231115822-en] render 10%
+[2026-12-31 17:29:25 IST] [INFO] [20261231115822-en] render 20%
+[2026-12-31 17:29:57 IST] [INFO] [20261231115822-en] render 30%
+[2026-12-31 17:30:30 IST] [INFO] [20261231115822-en] render 40%
+[2026-12-31 17:31:09 IST] [INFO] [20261231115822-en] render 50%
+[2026-12-31 17:31:46 IST] [INFO] [20261231115822-en] render 60%
+[2026-12-31 17:32:17 IST] [INFO] [20261231115822-en] render 70%
+[2026-12-31 17:33:03 IST] [INFO] [20261231115822-en] render 80%
+[2026-12-31 17:33:40 IST] [INFO] [20261231115822-en] render 90%
+[2026-12-31 17:34:15 IST] [INFO] [20261231115822-en] render 100%
+[2026-12-31 17:34:16 IST] [INFO] [20261231115822-en] Render finished: D:\CLIPSAI\out\20261231115822-en-the-chai-seller-outsmarted-a-millionaire.mp4 (30.2 MB)
+[2026-12-31 17:34:17 IST] [INFO] [20261231115822-en] YouTube title: The Chai Seller Outsmarted a Millionaire #Shorts
+[2026-12-31 17:34:17 IST] [INFO] [20261231115822-en] PREVIEW ONLY - not uploading (mode is "preview" (needs "publish")). Download the MP4 from the workflow artifact or ./out.
+[2026-12-31 17:34:17 IST] [INFO] [20261231120417-hi] === run 20261231120417-hi | lang=hi | mode=preview (MOCK) | publishing OFF - mode is "preview" (needs "publish")
+[2026-12-31 17:34:17 IST] [INFO] [20261231120417-hi] Story: "Chai wale ne crorepati ko hara diya" [business secrets] lang=hi 10 scenes, 135 words, model=mock
+[2026-12-31 17:34:19 IST] [INFO] [20261231120417-hi] Narration length: 52.0s (target 40-60s)
+[2026-12-31 17:34:21 IST] [INFO] [20261231120417-hi] Bundling Remotion project…
+[2026-12-31 17:34:25 IST] [INFO] [20261231120417-hi] Rendering 1080x1920 @ 30fps, 1587 frames (52.9s)
+[2026-12-31 17:34:25 IST] [INFO] [20261231120417-hi] render 0%
+[2026-12-31 17:34:53 IST] [INFO] [20261231120417-hi] render 10%
+[2026-12-31 17:35:21 IST] [INFO] [20261231120417-hi] render 20%
+[2026-12-31 17:35:57 IST] [INFO] [20261231120417-hi] render 30%
+[2026-12-31 17:36:26 IST] [INFO] [20261231120417-hi] render 40%
+[2026-12-31 17:37:05 IST] [INFO] [20261231120417-hi] render 50%
+[2026-12-31 17:37:36 IST] [INFO] [20261231120417-hi] render 60%
+[2026-12-31 17:38:05 IST] [INFO] [20261231120417-hi] render 70%
+[2026-12-31 17:38:50 IST] [INFO] [20261231120417-hi] render 80%
+[2026-12-31 17:39:28 IST] [INFO] [20261231120417-hi] render 90%
+[2026-12-31 17:40:08 IST] [INFO] [20261231120417-hi] render 100%
+[2026-12-31 17:40:09 IST] [INFO] [20261231120417-hi] Render finished: D:\CLIPSAI\out\20261231120417-hi-chai-wale-ne-crorepati-ko-hara-diya.mp4 (30.3 MB)
+[2026-12-31 17:40:10 IST] [INFO] [20261231120417-hi] YouTube title: चाय वाले ने करोड़पति को हरा दिया! #Shorts
+[2026-12-31 17:40:10 IST] [INFO] [20261231120417-hi] PREVIEW ONLY - not uploading (mode is "preview" (needs "publish")). Download the MP4 from the workflow artifact or ./out.
+[2026-12-31 17:40:10 IST] [INFO] [20261231120417-hi] === done
+[2026-12-31 17:47:47 IST] [INFO] [20261231121747-en] === run 20261231121747-en | lang=en | mode=preview | publishing OFF - mode is "preview" (needs "publish")
+[2026-12-31 17:47:48 IST] [INFO] [20261231121747-en] trends: google_trends -> 10 items
+[2026-12-31 17:47:49 IST] [INFO] [20261231121747-en] trends: hindi_wikipedia -> 15 items
+[2026-12-31 17:47:52 IST] [INFO] [20261231121747-en] trends: hacker_news -> 15 items
+[2026-12-31 17:47:52 IST] [INFO] [20261231121747-en] Gemini story attempt 1/3 (category: trending news explainer, lang=en)
+[2026-12-31 17:47:53 IST] [WARN] [20261231121747-en] gemini:gemini-2.5-flash failed (attempt 1/3): HTTP 404 from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).",
+    "status": "NOT_FOUND"
+  }
+}
+
+[2026-12-31 17:47:53 IST] [WARN] [20261231121747-en] Gemini model gemini-2.5-flash failed: HTTP 404 from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer 
+[2026-12-31 17:49:27 IST] [INFO] [20261231121747-en] Story: "Are Your Private Chats Really 100% Secret?" [mystery] lang=en 13 scenes, 116 words, model=gemini-flash-latest
+[2026-12-31 17:49:27 IST] [INFO] [20261231121747-en] EdgeTTS (en) voice=en-IN-PrabhatNeural
+[2026-12-31 17:49:42 IST] [INFO] [20261231121747-en] EdgeTTS subtitles parsed: 116 words
+[2026-12-31 17:49:42 IST] [INFO] [20261231121747-en] Narration length: 64.2s (target 40-60s)
+[2026-12-31 17:49:45 IST] [INFO] [20261231121747-en] Bundling Remotion project…
+[2026-12-31 17:49:50 IST] [INFO] [20261231121747-en] Rendering 1080x1920 @ 30fps, 1953 frames (65.1s)
+[2026-12-31 17:49:51 IST] [INFO] [20261231121747-en] render 0%
+[2026-12-31 17:50:31 IST] [INFO] [20261231121747-en] render 10%
+[2026-12-31 17:51:06 IST] [INFO] [20261231121747-en] render 20%
+[2026-12-31 17:51:35 IST] [INFO] [20261231121747-en] render 30%
+[2026-12-31 17:52:08 IST] [INFO] [20261231121747-en] render 40%
+[2026-12-31 17:52:35 IST] [INFO] [20261231121747-en] render 50%
+[2026-12-31 17:53:07 IST] [INFO] [20261231121747-en] render 60%
+[2026-12-31 17:53:37 IST] [INFO] [20261231121747-en] render 70%
+[2026-12-31 17:54:41 IST] [INFO] [20261231121747-en] render 80%
+[2026-12-31 17:55:22 IST] [INFO] [20261231121747-en] render 90%
+[2026-12-31 17:55:58 IST] [INFO] [20261231121747-en] render 100%
+[2026-12-31 17:56:00 IST] [INFO] [20261231121747-en] Render finished: D:\CLIPSAI\out\20261231121747-en-are-your-private-chats-really-100-secret.mp4 (34.3 MB)
+[2026-12-31 17:56:00 IST] [INFO] [20261231121747-en] YouTube title: Are Your Private Chats Really 100% Secret? #Shorts
+[2026-12-31 17:56:00 IST] [INFO] [20261231121747-en] PREVIEW ONLY - not uploading (mode is "preview" (needs "publish")). Download the MP4 from the workflow artifact or ./out.
+[2026-12-31 17:56:00 IST] [INFO] [20261231122600-hi] === run 20261231122600-hi | lang=hi | mode=preview | publishing OFF - mode is "preview" (needs "publish")
+[2026-12-31 17:56:02 IST] [INFO] [20261231122600-hi] trends: google_trends -> 10 items
+[2026-12-31 17:56:03 IST] [INFO] [20261231122600-hi] trends: hindi_wikipedia -> 15 items
+[2026-12-31 17:56:05 IST] [INFO] [20261231122600-hi] trends: hacker_news -> 15 items
+[2026-12-31 17:56:05 IST] [INFO] [20261231122600-hi] Gemini story attempt 1/3 (category: history, lang=hi)
+[2026-12-31 17:56:06 IST] [WARN] [20261231122600-hi] gemini:gemini-2.5-flash failed (attempt 1/3): HTTP 404 from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-started).",
+    "status": "NOT_FOUND"
+  }
+}
+
+[2026-12-31 17:56:06 IST] [WARN] [20261231122600-hi] Gemini model gemini-2.5-flash failed: HTTP 404 from https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash:generateContent: {
+  "error": {
+    "code": 404,
+    "message": "This model models/gemini-2.5-flash is no longer 
+[2026-12-31 17:58:06 IST] [WARN] [20261231122600-hi] gemini:gemini-flash-latest failed (attempt 1/3): This operation was aborted
+[2026-12-31 17:59:55 IST] [INFO] [20261231122955-hi] === run 20261231122955-hi | lang=hi | mode=preview | publishing OFF - mode is "preview" (needs "publish")
+[2026-12-31 17:59:57 IST] [INFO] [20261231122955-hi] trends: google_trends -> 10 items
+[2026-12-31 17:59:58 IST] [INFO] [20261231122955-hi] trends: hindi_wikipedia -> 15 items
+[2026-12-31 18:00:01 IST] [INFO] [20261231122955-hi] trends: hacker_news -> 15 items
+[2026-12-31 18:00:01 IST] [INFO] [20261231122955-hi] Gemini story attempt 1/3 (category: history, lang=hi)
+[2026-12-31 18:00:08 IST] [INFO] [20261231122955-hi] Story: "Ramayana film ka sabse bada sach!" [science] lang=hi 13 scenes, 108 words, model=gemini-3.5-flash-lite
+[2026-12-31 18:00:08 IST] [INFO] [20261231122955-hi] EdgeTTS (hi) voice=hi-IN-MadhurNeural
+[2026-12-31 18:00:34 IST] [INFO] [20261231122955-hi] EdgeTTS subtitles parsed: 113 words
+[2026-12-31 18:00:34 IST] [INFO] [20261231122955-hi] Narration length: 58.8s (target 40-60s)
+[2026-12-31 18:00:36 IST] [INFO] [20261231122955-hi] Bundling Remotion project…
+[2026-12-31 18:00:42 IST] [INFO] [20261231122955-hi] Rendering 1080x1920 @ 30fps, 1791 frames (59.7s)
+[2026-12-31 18:00:42 IST] [INFO] [20261231122955-hi] render 0%
+[2026-12-31 18:01:22 IST] [INFO] [20261231122955-hi] render 10%
+[2026-12-31 18:01:53 IST] [INFO] [20261231122955-hi] render 20%
+[2026-12-31 18:02:22 IST] [INFO] [20261231122955-hi] render 30%
+[2026-12-31 18:02:50 IST] [INFO] [20261231122955-hi] render 40%
+[2026-12-31 18:03:26 IST] [INFO] [20261231122955-hi] render 50%
+[2026-12-31 18:03:54 IST] [INFO] [20261231122955-hi] render 60%
+[2026-12-31 18:04:28 IST] [INFO] [20261231122955-hi] render 70%
+[2026-12-31 18:05:30 IST] [INFO] [20261231122955-hi] render 80%
+[2026-12-31 18:06:06 IST] [INFO] [20261231122955-hi] render 90%
+[2026-12-31 18:06:44 IST] [INFO] [20261231122955-hi] render 100%
+[2026-12-31 18:06:45 IST] [INFO] [20261231122955-hi] Render finished: D:\CLIPSAI\out\20261231122955-hi-ramayana-film-ka-sabse-bada-sach.mp4 (31.7 MB)
+[2026-12-31 18:06:45 IST] [INFO] [20261231122955-hi] YouTube title: रामायण फिल्म का सबसे बड़ा सच! #Shorts
+[2026-12-31 18:06:45 IST] [INFO] [20261231122955-hi] PREVIEW ONLY - not uploading (mode is "preview" (needs "publish")). Download the MP4 from the workflow artifact or ./out.
+[2026-12-31 18:06:45 IST] [INFO] [20261231122955-hi] === done
