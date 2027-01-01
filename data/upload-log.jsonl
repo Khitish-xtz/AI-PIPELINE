@@ -17,3 +17,5 @@
 {"at":"2026-12-31T12:10:10.581Z","runId":"20261231120417-hi","platform":"all","status":"skipped-preview","reason":"mode is \"preview\" (needs \"publish\")","title":"Chai wale ne crorepati ko hara diya","language":"hi"}
 {"at":"2026-12-31T12:26:00.916Z","runId":"20261231121747-en","platform":"all","status":"skipped-preview","reason":"mode is \"preview\" (needs \"publish\")","title":"Are Your Private Chats Really 100% Secret?","language":"en"}
 {"at":"2026-12-31T12:36:45.708Z","runId":"20261231122955-hi","platform":"all","status":"skipped-preview","reason":"mode is \"preview\" (needs \"publish\")","title":"Ramayana film ka sabse bada sach!","language":"hi"}
+{"at":"2027-01-01T11:38:14.481Z","runId":"run","platform":"pipeline","status":"failed","error":"Missing required environment variable(s): GEMINI_API_KEY","language":"en"}
+{"at":"2027-01-01T11:38:14.482Z","runId":"run","platform":"pipeline","status":"failed","error":"Missing required environment variable(s): GEMINI_API_KEY","language":"hi"}
